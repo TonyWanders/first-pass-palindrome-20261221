@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95)
+[![Rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95/TonyWanders/first-pass-palindrome-20261221/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95)
+[![Reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95/TonyWanders/first-pass-palindrome-20261221/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95)
